@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+  }
+  
+  .detailmain{
+    height: 100vh;
+    width: 100%;
+    background-color: antiquewhite;
+  }
+  .detail1{
+    height: 70%;
+    width: 70%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    /* border: 2px solid white; */
+  }
+
+ .detail1 img{
+    height: 50%;
+    width: 35%;
+    border-radius: 20px;
+  }
+  .detail2{
+    height: 50%;
+    width: 60%;
+    font-size: 10px;
+  }

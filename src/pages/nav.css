@@ -1,0 +1,16 @@
+.nv1{
+    height: 10%;
+    width: 100%;
+    border: 2px solid white;
+}
+nav{
+    height: 100%;
+    width: 20%;
+    /* border: 2px solid red; */
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+li{
+    list-style: none;
+}
